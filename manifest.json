@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-homepage-on-close",
+  "name": "Homepage on Close",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Automatically opens a configured homepage note when all tabs in the main workspace are closed.",
+  "author": "Dimanchello",
+  "authorUrl": "https://github.com/dimanchello/",
+  "isDesktopOnly": false
+}

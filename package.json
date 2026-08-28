@@ -1,0 +1,25 @@
+{
+  "name": "obsidian-homepage",
+  "version": "1.0.0",
+  "description": "An Obsidian plugin that opens a default homepage note when all tabs are closed.",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "homepage",
+    "tabs",
+    "workspace"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "esbuild": "^0.21.5",
+    "obsidian": "^1.7.2",
+    "tslib": "^2.6.2",
+    "typescript": "^5.4.5"
+  }
+}
